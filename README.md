@@ -18,5 +18,5 @@
 ---
 
 <div align="justify" style="max-width: 800px; margin: 0 auto;">
-<p>Hey, <b>I'm pawsec!</b> Just a tech</p>
+<p>Hey, <b>I'm pawsec!</b></p>
 </div>
